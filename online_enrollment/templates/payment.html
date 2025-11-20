@@ -1,0 +1,11 @@
+<h2>Payment</h2>
+
+<ul>
+    {% for payment in Payments %}
+        <li>{{ payment.Payment_ID}} - {{payment.Enrollment_ID}} | {{payment.Payment_Method}} | {{payment.Amount}} | {{payment.Status}}</li>
+
+    {% empty %}
+        <li> No Payments Found</li>
+
+    {%endfor%}
+</ul>

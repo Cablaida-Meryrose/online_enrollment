@@ -1,0 +1,11 @@
+<h2>Enrollment</h2>
+
+<ul>
+    {% for enrollment in Enrollments %}
+        <li>{{ enrollment.Enrollment_ID}} - {{enrollment.Student_ID}} | {{enrollment.Course_ID}} | {{enrollment.Enrollment_Date}} | {{enrollment.Status}}</li>
+
+    {% empty %}
+        <li> No Enrollments Found</li>
+
+    {%endfor%}
+</ul>

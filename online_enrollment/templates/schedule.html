@@ -1,0 +1,11 @@
+<h2>Schedule</h2>
+
+<ul>
+    {% for schedule in Schedules %}
+        <li>{{ schedule.Schedule_ID}} - {{schedule.Course_ID}} | {{schedule.Start_Date}} | {{schedule.End_Date}} | {{schedule.Time_Slots}}</li>
+
+    {% empty %}
+        <li> No Schedules Found</li>
+
+    {%endfor%}
+</ul>

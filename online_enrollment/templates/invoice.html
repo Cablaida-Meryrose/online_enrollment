@@ -1,0 +1,11 @@
+<h2>Invoice</h2>
+
+<ul>
+    {% for invoice in Invoices %}
+        <li>{{ invoice.Invoice_ID}} - {{invoice.Enrollment_ID}} | {{invoice.Invoice_Date}} | {{invoice.Due_Date}} | {{invoice.Total_Amount}}</li>
+
+    {% empty %}
+        <li> No Invoice Found</li>
+
+    {%endfor%}
+</ul>

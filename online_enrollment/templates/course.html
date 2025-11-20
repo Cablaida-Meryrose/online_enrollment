@@ -1,0 +1,11 @@
+<h2>Course</h2>
+
+<ul>
+    {% for course in Course %}
+        <li>{{ course.Course_ID}} - {{course.Course_Name}} | {{course.Description}} | {{course.Enrollment_Duration}} | {{course.Tuition_fee}}</li>
+
+        {% empty %}
+        <li> No Enrollments Found</li>
+
+    {%endfor%}
+</ul>
